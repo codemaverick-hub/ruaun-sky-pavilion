@@ -1,0 +1,18 @@
+{
+ "name": "Ru'Aun Sky Harp",
+ "short_name": "Ru'Aun Sky Harp",
+ "start_url": "./",
+ "scope": "./",
+ "display": "fullscreen",
+ "orientation": "any",
+ "background_color": "#0a0d1a",
+ "theme_color": "#0a0d1a",
+ "icons": [
+  {
+   "src": "art/ev-sky-pavilion.jpg",
+   "sizes": "512x512",
+   "type": "image/jpeg",
+   "purpose": "any"
+  }
+ ]
+}
